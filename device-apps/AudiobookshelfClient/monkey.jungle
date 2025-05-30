@@ -1,0 +1,49 @@
+project.manifest = manifest.xml
+project.appName = AudiobookshelfClient
+project.type = audioContentProvider
+
+# APP_TARGETS specifies the products that will be built. This should be a
+# space-delimited list of product names. It can also be "all" to build for
+# all products, "round" to build for all round devices, or "square" to build
+# for all square devices.
+APP_TARGETS = fr645m
+
+# BARREL_TARGETS specifies the barrels that will be built. This should be a
+# space-delimited list of barrel names.
+BARREL_TARGETS =
+
+# TEST_TARGETS specifies the products that will be built for tests. This
+# should be a space-delimited list of product names. It can also be "all" to
+# build for all products, "round" to build for all round devices, or "square"
+# to build for all square devices.
+TEST_TARGETS = $(APP_TARGETS)
+
+project.barrels =
+
+# Each product has its own build options. This can be used to specify resource
+# files to include, code to exclude, and more.
+fr645m.sourcePath = source
+fr645m.resourcePath = resources
+fr645m.barrelPath =
+fr645m.excludeAnnotations =
+
+# Options for the release build of the project.
+release.output = AudiobookshelfClient.iq
+release.jungleFiles = monkey.jungle
+release.resourcePath = resources
+release.barrelPath =
+release.excludeAnnotations =
+
+# Options for the debug build of the project.
+debug.output = AudiobookshelfClient-dbg.iq
+debug.jungleFiles = monkey.jungle
+debug.resourcePath = resources
+debug.barrelPath =
+debug.excludeAnnotations =
+
+# Options for the test build of the project.
+test.output = AudiobookshelfClient-test.iq
+test.jungleFiles = monkey.jungle;test.jungle
+test.resourcePath = resources;resources-test
+test.barrelPath =
+test.excludeAnnotations = Test;NoSim;NoDevice;NoWatchface;NoWidget;NoDatafield;NoApp

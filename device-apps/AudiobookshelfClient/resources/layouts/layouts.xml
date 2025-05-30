@@ -1,0 +1,22 @@
+<layouts>
+    <layout id="SettingsLayout">
+        <label id="serverUrlLabel" x="center" y="10" text="@Strings.ServerUrlLabel" color="Graphics.COLOR_WHITE" justification="Graphics.TEXT_JUSTIFY_CENTER" />
+        <text-field id="serverUrlField" x="center" y="30" width="80%" height="30" justification="Graphics.TEXT_JUSTIFY_CENTER" inputType="Toybox.WatchUi.TEXT_INPUT_TYPE_URL" initialText="@Strings.ServerUrlDefault" />
+
+        <label id="usernameLabel" x="center" y="70" text="@Strings.UsernameLabel" color="Graphics.COLOR_WHITE" justification="Graphics.TEXT_JUSTIFY_CENTER" />
+        <text-field id="usernameField" x="center" y="90" width="80%" height="30" justification="Graphics.TEXT_JUSTIFY_CENTER" inputType="Toybox.WatchUi.TEXT_INPUT_TYPE_ALPHANUMERIC" />
+
+        <label id="passwordLabel" x="center" y="130" text="@Strings.PasswordLabel" color="Graphics.COLOR_WHITE" justification="Graphics.TEXT_JUSTIFY_CENTER" />
+        <text-field id="passwordField" x="center" y="150" width="80%" height="30" justification="Graphics.TEXT_JUSTIFY_CENTER" inputType="Toybox.WatchUi.TEXT_INPUT_TYPE_PASSWORD" />
+
+        <button id="loginButton" x="center" y="190" width="50%" height="30" label="@Strings.LoginButtonLabel" behavior="onLogin" />
+
+        <label id="statusLabel" x="center" y="230" text="" color="Graphics.COLOR_WHITE" justification="Graphics.TEXT_JUSTIFY_CENTER" />
+    </layout>
+
+    <layout id="PodcastListLayout">
+        <!-- This label can be used for status messages like "Loading...", "No podcasts found", or error messages -->
+        <label id="statusMessage" x="center" y="center" text="@Strings.LoadingPodcasts" color="Graphics.COLOR_WHITE" justification="Graphics.TEXT_JUSTIFY_CENTER" />
+        <!-- The actual list will be drawn manually or by using a List View component if available/suitable -->
+    </layout>
+</layouts>

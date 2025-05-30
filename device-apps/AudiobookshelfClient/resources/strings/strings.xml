@@ -1,0 +1,32 @@
+<strings>
+    <string id="AppName">Audiobookshelf Client</string>
+
+    <string id="ServerUrlLabel">Server URL</string>
+    <string id="ServerUrlDefault">https://audiobookshelf.example.com</string>
+    <string id="UsernameLabel">Username</string>
+    <string id="PasswordLabel">Password</string>
+    <string id="LoginButtonLabel">Login</string>
+
+    <string id="StatusLoggingIn">Logging in...</string>
+    <string id="StatusLoginSuccessful">Login successful!</string>
+    <string id="StatusLoginFailed">Login failed: </string> <!-- Append error message -->
+    <string id="StatusHostNotReachable">Host not reachable</string>
+    <string id="StatusInvalidCredentials">Invalid credentials</string>
+    <string id="StatusUnknownError">Unknown error</string>
+
+    <string id="NoPodcastsFound">No podcasts found</string>
+    <string id="ErrorFetchingPodcasts">Error fetching podcasts: </string> <!-- Append error message -->
+    <string id="LoadingPodcasts">Loading podcasts...</string>
+    <string id="NoPodcastLibrary">No podcast library found on server.</string>
+    <string id="LoginRequired">Please login first.</string>
+
+    <string id="EpisodeLabel">Episode</string>
+    <string id="PodcastLabel">Podcast</string>
+    <string id="DownloadButtonLabel">Download</string>
+    <string id="DownloadingStatus">Downloading...</string>
+    <string id="DownloadCompleteStatus">Download Complete!</string>
+    <string id="PlayButtonLabel">Play</string>
+    <string id="ErrorDownloadingEpisode">Error downloading episode.</string>
+    <string id="ErrorPlayingEpisode">Error playing episode.</string>
+    <string id="FetchingPlaybackInfo">Fetching info...</string>
+</strings>

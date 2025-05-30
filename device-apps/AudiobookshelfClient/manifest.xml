@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<iq:manifest type="audio-content-provider-app" version="1">
+    <iq:application id="a3d0a0a0-0a0a-0a0a-0a0a-0a0a0a0a0a0a" entry="AudiobookshelfClientApp" name="@Strings.AppName" launcherIcon="@Drawables.LauncherIcon" minApiLevel="3.0.0">
+        <iq:products>
+            <iq:product id="fr645m"/>
+            <iq:product id="fr245m"/>
+            <iq:product id="fr945"/>
+            <iq:product id="fenix5plus"/>
+            <iq:product id="fenix5splus"/>
+            <iq:product id="fenix5xplus"/>
+            <iq:product id="fenix6pro"/>
+            <iq:product id="fenix6sap"/>
+            <iq:product id="fenix6xpro"/>
+            <iq:product id="marqadventurer"/>
+            <iq:product id="marqathlete"/>
+            <iq:product id="marqaviator"/>
+            <iq:product id="marqcaptain"/>
+            <iq:product id="marqdriver"/>
+            <iq:product id="vivoactive3m"/>
+            <iq:product id="vivoactive4"/>
+            <iq:product id="venu"/>
+        </iq:products>
+        <iq:permissions>
+            <iq:uses-permission id="Communications"/>
+            <iq:uses-permission id="Media"/>
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+    </iq:application>
+</iq:manifest>
