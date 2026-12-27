@@ -23,7 +23,7 @@ This repo is officially maintained by the Garmin Connect IQ team, containing a s
 **[Widgets](https://github.com/garmin/connectiq-apps/tree/master/widgets)**
 :   At-a-glance apps that are readily accessible from the watch face or device home screen. Widgets automatically close after a period of inactivity
 
-To find out more about the Connect IQ Application Types type please see the <a href="https://developer.garmin.com/connect-iq/programmers-guide/application-types/">Application Types</a> chapter in the Programmer's Guide.
+To find out more about the Connect IQ Application Types please see the <a href="https://developer.garmin.com/connect-iq/programmers-guide/application-types/">Application Types</a> chapter in the Programmer's Guide.
 
 ## Other Useful Info
 
@@ -33,7 +33,7 @@ The [Connect IQ forum] provides access to our community of amazing developers, a
 * [Connect IQ General Forum][Connect IQ Forum]: This is the main forum, and is the first stop for help and developer discussions.
 * [Connect IQ News & Announcements]: Keep up to date with the latest official SDK news from the Connect IQ team.
 * [Connect IQ App Ideas]: Post app ideas, or if you're a developer, find potential projects to work on.
-* [Connect IQ Showcase]: A place for developers to field questions about their apps and and address issues reported by their user base.
+* [Connect IQ Showcase]: A place for developers to field questions about their apps and address issues reported by their user base.
 * [Connect IQ Bug Reports]: This is where we talk about what's broken and how we plan to fix it.
 * [Connect IQ Wiki]: A wiki hosted on the forums that contains FAQs and other useful info.
 
@@ -43,10 +43,10 @@ Please be sure to refer to the <a href="https://forums.garmin.com/developer/conn
 * [Connect IQ Programmer's Guide]: This guide covers first time setup and discusses many key Connect IQ concepts.
 * [Connect IQ User Experience Guide]: A supplemental guide that contains suggestions for getting the most out of your apps on wearable products.
 * [Connect IQ API Documentation]: Full technical documentation of Connect IQ APIs.
-* [Garmin Connect]: Garmin Connect provides users with a dashboard and tools for review their fitness activites, including custom data from Connect IQ apps.
+* [Garmin Connect]: Garmin Connect provides users with a dashboard and tools for reviewing their fitness activities, including custom data from Connect IQ apps.
 * [Garmin Product Support]: The official Garmin product support online hub for basic device troubleshooting and non-Connect IQ related issues with Garmin products.
 * [garmin.com]: Your one-stop place for all things Garmin.
-* [Third-Party Tutorials and Open Source Apps]: This forum thread provides links to tutorials and open source projects that developers in the our community find helpful.
+* [Third-Party Tutorials and Open Source Apps]: This forum thread provides links to tutorials and open source projects that developers in our community find helpful.
 
 If you would like to get in touch with the Connect IQ team directly, you may do so by emailing <a href="mailto:ConnectIQ@garmin.com?subject=GitHub%20Contact:" target="_top">ConnectIQ@garmin.com</a>.
 
