@@ -64,4 +64,4 @@ Note: This assumes that you have the Eclipse IDE installed and configured for Co
 13. Select one or more tracks from the displayed list of downloaded tracks.
 14. Select _Done_ from the menu, and the app will exit.
 15. Run the sample in the simulator again.
-16. Select _Playback_ from the simulator top menu to display standard playback controls and current track information. Device inputs (buttons, touch screen, etc., depending on the devcie) can be used to control the selected track. **No actual playback occurs.**
+16. Select _Playback_ from the simulator top menu to display standard playback controls and current track information. Device inputs (buttons, touch screen, etc., depending on the device) can be used to control the selected track. **No actual playback occurs.**
